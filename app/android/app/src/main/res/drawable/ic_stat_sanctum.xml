@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status bar icon: the door, white on transparent. Generated from one drawing (the Sanctuary door). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M3.160,22.030 L3.160,10.810 A8.840,8.840 0 0,1 20.840,10.810 L20.840,22.030 Z M8.090,22.030 L8.090,12.340 A3.910,3.910 0 0,1 15.910,12.340 L15.910,22.030 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.436,15.230 A1.564,1.564 0 1,1 13.564,15.230 A1.564,1.564 0 1,1 10.436,15.230 Z M12.816,15.910 L13.360,19.310 L10.640,19.310 L11.184,15.910 Z" />
+</vector>

@@ -1,0 +1,25 @@
+[package]
+name = "rust_lib_sanctum"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+anyhow = "1"
+flutter_rust_bridge = "=2.12.0"
+rand = "0.8"
+sanctum-core = { path = "../../core" }
+sanctum-net = { path = "../../net" }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time"] }
+blake3 = "1"
+# Call audio: Kotlin hands sound to Rust directly (see call_jni.rs).
+jni = { version = "0.21.1", default-features = false }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(frb_expand)'] }
